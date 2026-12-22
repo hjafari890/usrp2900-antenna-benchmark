@@ -1,0 +1,6 @@
+numpy>=1.24
+matplotlib>=3.7
+PyQt5>=5.15
+pytest>=7.4
+# Optional (required for real NI USRP-2900 / B200 hardware; install via Radioconda or Ettus UHD):
+# uhd
